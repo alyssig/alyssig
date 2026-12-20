@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">Alyssia Gaston</title><desc id="desc">Software engineering, artificial intelligence, and robotics. Building with curiosity and purpose.</desc>
-<rect x="1" y="1" width="1198" height="298" rx="16" fill="#111214" stroke="#44474b"/>
-<path d="M800 1V299M920 1V299M1040 1V299M1160 1V299M800 75H1199M800 150H1199M800 225H1199" stroke="#24272b" fill="none"/>
-<g fill="none" stroke="#e5e5e3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="901" y="100" width="164" height="100" rx="13"/><path d="M956 132L937 150L956 168M1011 132L1030 150L1011 168M994 128L973 172M951 216H1015M983 200V216"/></g>
-<text x="60" y="66" fill="#a8afb8" font-size="14" font-family="monospace" letter-spacing="3">COMPUTER SCIENCE · UNIVERSITY OF SOUTH CAROLINA</text>
-<text x="56" y="144" fill="#f5f5f0" font-size="65" font-family="Arial,sans-serif" font-weight="700">Alyssia Gaston</text>
-<text x="60" y="193" fill="#ced1d6" font-size="22" font-family="Arial,sans-serif">Software engineering / AI / Robotics</text>
-<path d="M60 224H112" stroke="#b6bfc9" stroke-width="3"/><text x="60" y="261" fill="#a8afb8" font-size="16" font-family="Arial,sans-serif">Building with curiosity and purpose.</text></svg>
