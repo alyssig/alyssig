@@ -1,20 +1,34 @@
 ![Swearingen Engineering Center — Software, AI, Robotics. Accessible by design.](assets/swearingen-banner.png)
 
-# Alyssia Gaston
+# Alyssia (Gabrielle) Gaston
 
 **Software engineering · Artificial intelligence · Robotics**
 
-Computer Science at the **University of South Carolina**. My work spans software prototyping, Python automation, AI transcription quality review, and mechanical design. I focus on practical applications of computing and accessible technology.
+Computer Science at the **University of South Carolina**, with work spanning software interfaces, Python automation, AI transcription quality review, and mechanical design. My projects explore campus technology and accessible robotics; my applied work connects computing with digital collections and lunar drilling research.
 
 [Portfolio](https://alyssia-gaston.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/alyssia-gaston-857138375/)
 
-## Selected projects
+## Selected engineering work
 
-| Project | Technical focus | Evidence and status |
-| --- | --- | --- |
-| **[CampusConnect](https://github.com/alyssig/campusconnect)** | Campus discovery and community interfaces built with HTML, CSS, and JavaScript | [Source and implementation notes](https://github.com/alyssig/campusconnect#readme). Interactive prototype using sample data; persistence and authentication are planned. |
-| **[AURA](https://github.com/alyssig/aura)** | Accessible campus companion robot concept, combining navigation, companionship, and safety-assistance ideas | [Concept documentation and CAD history](https://github.com/alyssig/aura#readme). Early-stage concept; not a deployed robot. |
-| **[Digital portfolio](https://alyssia-gaston.netlify.app/)** | Project documentation, engineering work, and professional experience | [View portfolio](https://alyssia-gaston.netlify.app/). A consolidated overview of selected work. |
+### CampusConnect
+
+**Campus discovery and community · HTML, CSS, JavaScript**
+
+A front-end prototype bringing campus navigation, dining, study spaces, events, and student discussions into one interface. Includes sample-data interactions for posts, comments, groups, and event RSVPs.
+
+**Stage:** interactive prototype with in-memory state. Persistent storage, authentication, and shared messaging are future work.
+
+[Explore the source](https://github.com/alyssig/campusconnect) · [Project scope](https://github.com/alyssig/campusconnect#readme)
+
+### AURA
+
+**Accessible campus robotics · Concept development and CAD**
+
+An accessible campus companion concept exploring navigation, companionship, and safety assistance. The repository documents the current direction and preserves SolidWorks renders from an earlier quadruped design.
+
+**Stage:** concept and design documentation. The earlier CAD renders do not represent a working campus companion.
+
+[Explore the concept](https://github.com/alyssig/aura) · [Design history](https://github.com/alyssig/aura#earlier-design-exploration)
 
 ## Technical background
 
@@ -25,7 +39,7 @@ Computer Science at the **University of South Carolina**. My work spans software
 
 ## Research and applied work
 
-- **Digital collections · University of South Carolina** — Python automation and AI transcription quality review in support of digital collections work.
+- **Digital collections · University of South Carolina** — Python automation and AI transcription quality review for digital collections workflows.
 - **Lunar drilling research · NASA South Carolina Space Grant Consortium** — team-based lunar regolith drilling prototype research involving CAD and mechanical simulation.
 
 ## Academic studies
@@ -37,4 +51,4 @@ Selected coursework in numerical computing and data analysis:
 
 ---
 
-**Professional interests:** software engineering, applied AI, accessible technology, and robotics.
+[View the full portfolio](https://alyssia-gaston.netlify.app/) for additional project materials, engineering work, and professional experience.
