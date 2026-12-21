@@ -22,13 +22,13 @@ A front-end prototype bringing campus navigation, dining, study spaces, events, 
 
 ### AURA
 
-**Accessible campus robotics · Concept development and CAD**
+**Campus escort & conversational robotics · CAD development**
 
-An accessible campus companion concept exploring navigation, companionship, and safety assistance. The repository documents the current direction and preserves SolidWorks renders from an earlier quadruped design.
+A campus escort robot concept designed to accompany students between campus destinations. Planned capabilities include polite, two-way AI voice conversation, autonomous navigation, and detection of approaching vehicles, pedestrians, and obstacles.
 
-**Stage:** concept and design documentation. The earlier CAD renders do not represent a working campus companion.
+**Stage:** CAD and concept development using a reference quadruped platform. Physical hardware, navigation, and speech interaction have not yet been implemented.
 
-[Explore the concept](https://github.com/alyssig/aura) · [Design history](https://github.com/alyssig/aura#earlier-design-exploration)
+[Explore the concept](https://github.com/alyssig/aura) · [Computing and sensing plan](https://github.com/alyssig/aura#computing-and-sensing-plan)
 
 ## Technical background
 
